@@ -1,4 +1,4 @@
-# Alma & Sanjin — 27 August 2027, Järvsö
+# Alma & Sanjin — 21 August 2027, Järvsö
 
 Two versions of the same two pages (Save the Date + wedding page), sharing the
 words, the language switch and the RSVP:
@@ -65,8 +65,6 @@ All copy for all three languages is in `assets/js/i18n.js`. These are
 **placeholders until you decide them**:
 
 - The schedule times (shown as "preliminary" on the page)
-- The venue (not named anywhere yet)
-- Where to stay (the page says a list comes with the invitation)
 - An RSVP deadline and a contact for "tell us directly" (not set)
 
 ## The painting

@@ -47,9 +47,9 @@ class ServerTest(unittest.TestCase):
         return {"Authorization": "Basic " + base64.b64encode(f"x:{pw}".encode()).decode()}
 
     def test_pages_and_assets_served(self):
-        for p in ("/", "/wedding.html", "/larsson/", "/larsson/wedding.html", "/assets/css/klimt.css", "/assets/css/site.css", "/assets/sanjin-alma-2027-08-27.ics"):
+        for p in ("/", "/wedding.html", "/larsson/", "/larsson/wedding.html", "/assets/css/klimt.css", "/assets/css/site.css", "/assets/alma-sanjin-2027-08-21.ics"):
             self.assertEqual(self.req(p)[0], 200, p)
-        self.assertIn("text/calendar", self.req("/assets/sanjin-alma-2027-08-27.ics")[1]["Content-Type"])
+        self.assertIn("text/calendar", self.req("/assets/alma-sanjin-2027-08-21.ics")[1]["Content-Type"])
 
     def test_code_is_revalidated_and_version_reported(self):
         st, h, _ = self.req("/assets/js/journey.js")

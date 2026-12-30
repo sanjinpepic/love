@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alma & Sanjin//Save the Date//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alma-sanjin-wedding-20270821@alma-sanjin
+DTSTAMP:20261230T140000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:Alma & Sanjin — wedding / bröllop / vjenčanje
+LOCATION:Ersk-Anders loge\, Skästra\, Järvsö\, Hälsingland\, Sweden
+DESCRIPTION:Fri 20 mingle\, Sat 21 party\, Sun 22 goodbyes.\n
+ Fre 20 mingel\, lör 21 fest\, sön 22 hejdå.\n
+ Pet 20 druženje\, sub 21 slavlje\, ned 22 rastanak.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

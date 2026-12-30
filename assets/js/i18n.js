@@ -1,11 +1,11 @@
 /* All words on both pages, in English, Swedish and Bosnian.
-   Lines marked PRELIMINARY are placeholders until the venue and times are settled. */
+   Lines marked PRELIMINARY are placeholders until the times are settled. */
 window.WEDDING = {
   // Where the RSVP form posts. Same-origin by default (server/server.py).
   // If the pages are hosted elsewhere, set this to the full URL of the server, e.g.
   // "https://rsvp.example.com/api/rsvp", and set ALLOWED_ORIGIN on the server.
   rsvpEndpoint: "/api/rsvp",
-  icsPath: "assets/sanjin-alma-2027-08-27.ics"  // relative to the page
+  icsPath: "assets/alma-sanjin-2027-08-21.ics"  // relative to the page
 };
 
 window.I18N = {
@@ -19,15 +19,15 @@ window.I18N = {
     "k.credits": "Painted for Alma & Sanjin, after Gustav Klimt.",
     "k.alt": "A painting in small dabs of colour, after Klimt: the forested hill of Järvsöklack fills the square, crossed by a pale hay meadow; white and red farms and the white church stand along the shore, reflected in the river Ljusnan.",
     "k.orchard": "A glade in a Hälsingland wood painted in small dabs of colour, after Klimt: birches, an aspen, a rowan with red berries and spruces, with ferns and flowers on the forest floor.",
-    "k.year": "Friday 27 August 2027",
+    "k.year": "Saturday 21 August 2027",
     "meta.std.title": "Save the date · Alma & Sanjin",
-    "meta.wed.title": "Alma & Sanjin · 27 August 2027 · Järvsö",
+    "meta.wed.title": "Alma & Sanjin · 21 August 2027 · Järvsö",
     "skip": "Skip to content",
     "lang.label": "Language",
 
     "std.lede": "are getting married",
-    "std.weekday": "Friday · Järvsö, Hälsingland",
-    "std.save": "Please save the date — the invitation will follow.",
+    "std.weekday": "Saturday · Ersk-Anders loge, Skästra, Järvsö",
+    "std.save": "Mingle Friday 20, party Saturday 21, grilled sausages and goodbyes Sunday 22 August. The invitation will follow.",
     "cta.calendar": "Add to calendar",
     "cta.wedding": "The wedding page",
 
@@ -42,18 +42,18 @@ window.I18N = {
     "nav.travel": "Getting there",
     "nav.stay": "Stay",
     "nav.rsvp": "RSVP",
-    "date.long": "Friday 27 August 2027",
-    "place": "Järvsö, Hälsingland, Sweden",
+    "date.long": "Saturday 21 August 2027",
+    "place": "Ersk-Anders loge, Skästra, Järvsö, Sweden",
 
     "welcome.title": "Welcome",
     "welcome.p1": "We are getting married at the end of summer, in the green valley of the Ljusnan river in Hälsingland — and we would love to have you there.",
     "welcome.p2": "This page gathers what you need: how the day will unfold, how to find your way to Järvsö, where to stay, and a place to tell us you’re coming. We’ll add more as the details are settled.",
 
     "day.title": "The day",
-    "day.note": "A preliminary outline — the venue and exact times come with the invitation.",
+    "day.note": "A preliminary outline — exact times come with the invitation.",
     "day.1.t": "Guests arrive", "day.1.d": "Find a seat, find a friend.",
     "day.2.t": "Ceremony", "day.2.d": "The part with the vows.",
-    "day.3.t": "Toasts in the garden", "day.3.d": "Something cold to drink under the birches.",
+    "day.3.t": "Toasts outdoors", "day.3.d": "Something cold to drink outside the barn.",
     "day.4.t": "Dinner", "day.4.d": "Long tables, speeches, and plenty of time.",
     "day.5.t": "Dancing", "day.5.d": "Until the August night turns blue.",
     "day.6.t": "Late-night snack", "day.6.d": "Vickning — a Swedish wedding tradition.",
@@ -70,8 +70,8 @@ window.I18N = {
     "travel.air.d": "Fly to Stockholm Arlanda and continue by train, or to Sundsvall–Timrå, about two hours away by car.",
 
     "stay.title": "Where to stay",
-    "stay.p1": "Järvsö is a small village and late August is a lovely time to be there, so it’s wise to book early.",
-    "stay.p2": "We’ll share a short list of places to stay nearby with the invitation. If you’d like to make a few days of it, the valley is made for walks, swims and long evenings.",
+    "stay.p1": "Järvsö is a small village and late August is a lovely time to be there, but rooms are scarce that weekend, so please book early.",
+    "stay.p2": "Some suggestions: Bergshotellet, JBP Hotell, Järvsöbaden (Saturday night only) and Järvsö Vandrarhem, or a cabin through Airbnb, Booking.com or jarvso.se. If you’d like to make a few days of it, the valley is made for walks, swims and long evenings.",
 
     "rsvp.title": "RSVP",
     "rsvp.intro": "Let us know whether you can come. One answer per household is perfect.",
@@ -112,15 +112,15 @@ window.I18N = {
     "k.credits": "Målat för Alma & Sanjin, efter Gustav Klimt.",
     "k.alt": "En målning i små penseldrag, efter Klimt: Järvsöklackens skogklädda sluttning fyller kvadraten, korsad av en ljus slåtteräng; vita och röda gårdar och den vita kyrkan står längs stranden och speglas i Ljusnan.",
     "k.orchard": "En glänta i en hälsingeskog målad i små penseldrag, efter Klimt: björkar, en asp, en rönn med röda bär och granar, med ormbunkar och blommor på skogsbotten.",
-    "k.year": "Fredag 27 augusti 2027",
+    "k.year": "Lördag 21 augusti 2027",
     "meta.std.title": "Spara datumet · Alma & Sanjin",
-    "meta.wed.title": "Alma & Sanjin · 27 augusti 2027 · Järvsö",
+    "meta.wed.title": "Alma & Sanjin · 21 augusti 2027 · Järvsö",
     "skip": "Hoppa till innehållet",
     "lang.label": "Språk",
 
     "std.lede": "gifter sig",
-    "std.weekday": "Fredag · Järvsö, Hälsingland",
-    "std.save": "Spara datumet — inbjudan kommer senare.",
+    "std.weekday": "Lördag · Ersk-Anders loge, Skästra, Järvsö",
+    "std.save": "Mingel fredag 20, fest lördag 21 och enkel grillkorv och hejdå söndag 22 augusti. Inbjudan kommer senare.",
     "cta.calendar": "Lägg till i kalendern",
     "cta.wedding": "Bröllopssidan",
 
@@ -135,18 +135,18 @@ window.I18N = {
     "nav.travel": "Hitta hit",
     "nav.stay": "Boende",
     "nav.rsvp": "OSA",
-    "date.long": "Fredag 27 augusti 2027",
-    "place": "Järvsö, Hälsingland",
+    "date.long": "Lördag 21 augusti 2027",
+    "place": "Ersk-Anders loge, Skästra, Järvsö",
 
     "welcome.title": "Välkommen",
     "welcome.p1": "Vi gifter oss i slutet av sommaren, i den gröna Ljusnandalen i Hälsingland — och vi vill så gärna ha dig där.",
     "welcome.p2": "Här samlar vi det du behöver: hur dagen blir, hur du hittar till Järvsö, var du kan bo och var du svarar om du kommer. Vi fyller på allteftersom detaljerna blir klara.",
 
     "day.title": "Dagen",
-    "day.note": "Ett preliminärt upplägg — plats och exakta tider kommer med inbjudan.",
+    "day.note": "Ett preliminärt upplägg — exakta tider kommer med inbjudan.",
     "day.1.t": "Gästerna anländer", "day.1.d": "Hitta en plats, hitta en vän.",
     "day.2.t": "Vigsel", "day.2.d": "Delen med löftena.",
-    "day.3.t": "Skål i trädgården", "day.3.d": "Något kallt att dricka under björkarna.",
+    "day.3.t": "Skål utomhus", "day.3.d": "Något kallt att dricka utanför logen.",
     "day.4.t": "Middag", "day.4.d": "Långbord, tal och gott om tid.",
     "day.5.t": "Dans", "day.5.d": "Tills augustinatten blir blå.",
     "day.6.t": "Vickning", "day.6.d": "Lite mat sent på natten, som sig bör.",
@@ -163,8 +163,8 @@ window.I18N = {
     "travel.air.d": "Flyg till Stockholm Arlanda och fortsätt med tåg, eller till Sundsvall–Timrå, ungefär två timmar bort med bil.",
 
     "stay.title": "Boende",
-    "stay.p1": "Järvsö är en liten ort och sensommaren är en fin tid att vara här, så boka gärna i god tid.",
-    "stay.p2": "Vi skickar en kort lista med boenden i närheten tillsammans med inbjudan. Vill du stanna några dagar är dalen som gjord för promenader, bad och långa kvällar.",
+    "stay.p1": "Järvsö är en liten ort och sensommaren är en fin tid att vara här, men det är ont om boende den helgen, så boka gärna redan nu.",
+    "stay.p2": "Några tips: Bergshotellet, JBP Hotell, Järvsöbaden (bara lördagsnatten) och Järvsö Vandrarhem, eller en stuga via Airbnb, Booking.com eller jarvso.se. Vill du stanna några dagar är dalen som gjord för promenader, bad och långa kvällar.",
 
     "rsvp.title": "OSA",
     "rsvp.intro": "Berätta om du kan komma. Ett svar per hushåll räcker fint.",
@@ -205,15 +205,15 @@ window.I18N = {
     "k.credits": "Naslikano za Almu i Sanjina, po uzoru na Gustava Klimta.",
     "k.alt": "Slika u sitnim potezima boje, po uzoru na Klimta: šumovita padina brda Järvsöklack ispunjava kvadrat, presječena svijetlom livadom; bijele i crvene kuće i bijela crkva stoje uz obalu i ogledaju se u rijeci Ljusnan.",
     "k.orchard": "Proplanak u šumi Hälsinglanda naslikan sitnim potezima boje, po uzoru na Klimta: breze, jasika, oskoruša s crvenim bobicama i smreke, s paprati i cvijećem na šumskom tlu.",
-    "k.year": "Petak, 27. august 2027.",
+    "k.year": "Subota, 21. august 2027.",
     "meta.std.title": "Sačuvajte datum · Alma & Sanjin",
-    "meta.wed.title": "Alma & Sanjin · 27. august 2027. · Järvsö",
+    "meta.wed.title": "Alma & Sanjin · 21. august 2027. · Järvsö",
     "skip": "Preskoči na sadržaj",
     "lang.label": "Jezik",
 
     "std.lede": "se vjenčavaju",
-    "std.weekday": "Petak · Järvsö, Hälsingland",
-    "std.save": "Sačuvajte datum — pozivnica slijedi.",
+    "std.weekday": "Subota · Ersk-Anders loge, Skästra, Järvsö",
+    "std.save": "Petak 20: druženje, subota 21: slavlje, nedjelja 22. august: kobasice s roštilja i rastanak. Pozivnica slijedi.",
     "cta.calendar": "Dodaj u kalendar",
     "cta.wedding": "Stranica vjenčanja",
 
@@ -228,18 +228,18 @@ window.I18N = {
     "nav.travel": "Kako doći",
     "nav.stay": "Smještaj",
     "nav.rsvp": "Potvrda",
-    "date.long": "Petak, 27. august 2027.",
-    "place": "Järvsö, Hälsingland, Švedska",
+    "date.long": "Subota, 21. august 2027.",
+    "place": "Ersk-Anders loge, Skästra, Järvsö, Švedska",
 
     "welcome.title": "Dobrodošli",
     "welcome.p1": "Vjenčavamo se krajem ljeta, u zelenoj dolini rijeke Ljusnan u Hälsinglandu — i jako bismo voljeli da budete s nama.",
     "welcome.p2": "Ovdje je sve što vam treba: kako će dan proteći, kako doći u Järvsö, gdje odsjesti i gdje nam možete potvrditi dolazak. Ostale detalje dodajemo čim budu poznati.",
 
     "day.title": "Dan vjenčanja",
-    "day.note": "Okvirni plan — mjesto i tačna vremena stižu s pozivnicom.",
+    "day.note": "Okvirni plan — tačna vremena stižu s pozivnicom.",
     "day.1.t": "Dolazak gostiju", "day.1.d": "Nađite mjesto, nađite prijatelja.",
     "day.2.t": "Vjenčanje", "day.2.d": "Dio sa zavjetima.",
-    "day.3.t": "Zdravica u vrtu", "day.3.d": "Nešto hladno za piće pod brezama.",
+    "day.3.t": "Zdravica na otvorenom", "day.3.d": "Nešto hladno za piće ispred sale.",
     "day.4.t": "Večera", "day.4.d": "Dugi stolovi, zdravice i dovoljno vremena.",
     "day.5.t": "Ples", "day.5.d": "Dok augustovska noć ne poplavi.",
     "day.6.t": "Ponoćna zakuska", "day.6.d": "Vickning — švedski svadbeni običaj.",
@@ -256,8 +256,8 @@ window.I18N = {
     "travel.air.d": "Letite do Stockholm Arlande pa nastavite vozom, ili do Sundsvall–Timrå, oko dva sata vožnje autom.",
 
     "stay.title": "Smještaj",
-    "stay.p1": "Järvsö je malo mjesto, a kraj augusta je divno doba za posjetu, pa je dobro rezervisati na vrijeme.",
-    "stay.p2": "Uz pozivnicu ćemo poslati kratak spisak smještaja u blizini. Ako želite ostati nekoliko dana, dolina je kao stvorena za šetnje, kupanje i duge večeri.",
+    "stay.p1": "Järvsö je malo mjesto, a kraj augusta je divno doba za posjetu, ali tog vikenda ima malo slobodnog smještaja, pa ga rezervišite što ranije.",
+    "stay.p2": "Nekoliko prijedloga: Bergshotellet, JBP Hotell, Järvsöbaden (samo noć sa subote na nedjelju) i Järvsö Vandrarhem, ili vikendica preko Airbnb-a, Booking.com-a ili jarvso.se. Ako želite ostati nekoliko dana, dolina je kao stvorena za šetnje, kupanje i duge večeri.",
 
     "rsvp.title": "Potvrda dolaska",
     "rsvp.intro": "Javite nam možete li doći. Dovoljan je jedan odgovor po domaćinstvu.",

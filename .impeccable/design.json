@@ -384,7 +384,7 @@
       },
       "k-year": {
         "displayName": "Year (Klimt)",
-        "purpose": "The date 27 · 08 · 2027 on the label and in the footer."
+        "purpose": "The date 21 · 08 · 2027 on the label and in the footer."
       },
       "k-place": {
         "displayName": "Place (Klimt)",
@@ -662,7 +662,7 @@
       "kind": "custom",
       "refersTo": "k-painting",
       "description": "Klimt signature: the square painting (here its pre-paint ground) beside its museum-print label.",
-      "html": "<div class=\"ds-k-print\"><div class=\"ds-k-sq\" role=\"img\" aria-label=\"Painting\"></div><div class=\"ds-k-label-block\"><p class=\"ds-k-names\">Sanjin<br>&amp; Alma</p><p class=\"ds-k-sub\">are getting married</p><p class=\"ds-k-place\">Järvsö · Hälsingland</p><p class=\"ds-k-year\">27 · 08 · 2027</p></div></div>",
+      "html": "<div class=\"ds-k-print\"><div class=\"ds-k-sq\" role=\"img\" aria-label=\"Painting\"></div><div class=\"ds-k-label-block\"><p class=\"ds-k-names\">Sanjin<br>&amp; Alma</p><p class=\"ds-k-sub\">are getting married</p><p class=\"ds-k-place\">Järvsö · Hälsingland</p><p class=\"ds-k-year\">21 · 08 · 2027</p></div></div>",
       "css": ":root{--ground:#f6f7f3;--slate:#44524f;--slate-soft:#5f6c69;--violet:#4f569c;--caps:'Tenor Sans','Gill Sans','Segoe UI',sans-serif;--text:'Alegreya',Georgia,serif} .ds-k-print{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:2.5rem;background:var(--ground);color:var(--slate);padding:1.5rem} .ds-k-sq{width:12rem;aspect-ratio:1;background:#e8ece4 radial-gradient(circle at 30% 40%,#7fb84a 0 18%,transparent 19%),radial-gradient(circle at 65% 55%,#3f7f3e 0 22%,transparent 23%)} .ds-k-label-block{text-align:center} .ds-k-label-block p{margin:0} .ds-k-names{font:400 1.7rem/1.25 var(--caps);letter-spacing:.3em;text-transform:uppercase;margin-right:-.3em !important} .ds-k-sub{margin-top:.8rem !important;font:italic 1.15rem/1.6 var(--text);color:var(--slate-soft)} .ds-k-place{margin-top:2rem !important;font:.9rem/1.6 var(--caps);letter-spacing:.24em;text-transform:uppercase} .ds-k-year{margin-top:.3rem !important;font:1.15rem/1 var(--caps);letter-spacing:.32em}"
     },
     {

@@ -292,7 +292,7 @@ The painting palettes are not UI tokens. Klimt's dab palettes (yellow-greens, gr
 ### Hierarchy (Klimt)
 - **Names** (Tenor Sans 400, clamp 1.7rem to 2.9rem, 1.25, 0.3em): uppercase; "Alma" and "& Sanjin" stack as two lines when the label sits beside the painting. A negative right margin equal to the tracking keeps the centred line optically centred.
 - **Heading** (Tenor Sans 400, clamp 1.15rem to 1.5rem, 1.3, 0.3em): uppercase, centred section titles (left-aligned beside a painting).
-- **Year** (Tenor Sans 400, 1.15rem, 0.32em): "27 · 08 · 2027".
+- **Year** (Tenor Sans 400, 1.15rem, 0.32em): "21 · 08 · 2027".
 - **Place** (Tenor Sans 400, 0.9rem, 0.24em): "Järvsö · Hälsingland", uppercase, a step above the year.
 - **Link** (Tenor Sans 400, 0.8rem, 0.22em): uppercase action links; the top bar runs at 0.78rem, 0.24em; the send link at 0.85rem, 0.26em.
 - **Label** (Tenor Sans 400, 0.8rem, 0.18em): form labels and legends, uppercase. Schedule item names 0.92rem at 0.14em; travel headings 0.85rem at 0.2em; route stations 0.72rem.
@@ -303,7 +303,7 @@ The painting palettes are not UI tokens. Klimt's dab palettes (yellow-greens, gr
 
 ### Hierarchy (Larsson)
 - **Display** (Della Respira 400, clamp 3.2rem to 6rem, 0.98): the couple's names in the sky, one line on wide screens. The ampersand is ink at 0.78em.
-- **Numeral** (Della Respira 400, clamp 1.9rem to 3rem, 1, lining figures): the date as 27 · 08 · 2027 in falu with gold-deep dots; schedule times at 1.6rem with tabular figures; the terminus at 1.35rem; the signature at clamp 1.9rem to 2.5rem; the thank-you word at clamp 3.4rem to 6rem.
+- **Numeral** (Della Respira 400, clamp 1.9rem to 3rem, 1, lining figures): the date as 21 · 08 · 2027 in falu with gold-deep dots; schedule times at 1.6rem with tabular figures; the terminus at 1.35rem; the signature at clamp 1.9rem to 2.5rem; the thank-you word at clamp 3.4rem to 6rem.
 - **Headline** (Alegreya 500, clamp 2.1rem to 3.4rem, 1.05): section titles. The RSVP title runs larger (clamp 2.4rem to 4rem, 1).
 - **Title** (Alegreya 500, 1.3rem): "By train / by car / by air"; schedule item names at 1.15rem.
 - **Lede** (Alegreya italic 400, clamp 1.25rem to 1.65rem): "are getting married", in ink soft.

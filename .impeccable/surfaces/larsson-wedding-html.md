@@ -9,7 +9,7 @@ related_targets: []
 
 Scope: `larsson/wedding.html`. Mode: **Read** with one **Operate** task (RSVP). Same painted stage as the Save the Date, then sections on watercolour paper with painted vignettes. Code-led.
 
-Content truth: Friday 27 August 2027, Järvsö. Venue, times, accommodation, dress code, deadline undecided — copy says "preliminary"/"details to follow", all in `assets/js/i18n.js`. RSVP posts to the couple's SQLite via `server/server.py`.
+Content truth: Saturday 21 August 2027, Järvsö. Venue, times, accommodation, dress code, deadline undecided — copy says "preliminary"/"details to follow", all in `assets/js/i18n.js`. RSVP posts to the couple's SQLite via `server/server.py`.
 
 ## Direction contract
 

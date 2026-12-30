@@ -1,4 +1,4 @@
-// Järvsö, 27 August: a wedding painted in the manner of Carl Larsson,
+// Järvsö, 21 August: a wedding painted in the manner of Carl Larsson,
 // with a little of Klimt's gold. Each export returns one paper layer as SVG.
 "use strict";
 const B = require("./brush");

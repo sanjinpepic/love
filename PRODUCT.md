@@ -23,7 +23,7 @@ lists answers and exports CSV.
 ## Product Purpose
 
 1. **Save the Date** — tell guests early that Alma & Sanjin marry on
-   **Friday 27 August 2027** in **Järvsö** (Hälsingland, Sweden), let them put
+   **Saturday 21 August 2027** in **Järvsö** (Hälsingland, Sweden), let them put
    it in their calendar in one tap, and point to the wedding page.
 2. **Wedding page** — everything a guest needs: the day, getting to Järvsö,
    staying there, and an RSVP that lands in the couple's own SQLite database.
@@ -47,9 +47,10 @@ than once (save the date months ahead, wedding page closer to the day).
 
 - Languages: English, Swedish (svenska), Bosnian (bosanski) — toggle on both
   pages; Bosnian needs č ć đ š ž, Swedish å ä ö.
-- Date: Friday 27 August 2027. Place: Järvsö, Hälsingland, Sweden.
-- **Undecided (must not be invented as fact):** venue name, exact schedule
-  times, accommodation arrangements, dress code, RSVP deadline, contact details.
+- Date: Saturday 21 August 2027. Place: Ersk-Anders loge, Skästra, Järvsö, Hälsingland, Sweden.
+  Weekend: mingle Friday 20, party Saturday 21, grilled sausages and goodbyes Sunday 22.
+- **Undecided (must not be invented as fact):** exact schedule
+  times, dress code, RSVP deadline, contact details.
   Placeholder copy is labelled as preliminary and collected in one file.
 
 ## Brand Commitments
@@ -72,7 +73,7 @@ than once (save the date months ahead, wedding page closer to the day).
   Järvsö and their wedding, not a gallery of Larsson's work.
 - `assets/paint/` — the site's own watercolour layers and vignettes, generated
   by `tools/paint` (reproducible, seeded).
-- No photos of the couple, no story text, no venue details yet — do not
+- No photos of the couple, no story text, no venue photos yet — do not
   fabricate them.
 
 ## Product Principles
